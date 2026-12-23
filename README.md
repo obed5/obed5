@@ -9,12 +9,12 @@ Je développe mes produits sous la marque **JAWEN SERVICES**.
 
 | Produit | Ce qu'il fait | Technologies |
 |---|---|---|
-| **[Togital](https://togital.org)** | Gestion de cabinets d'avocats : dossiers, audiences, honoraires, portail client | Laravel, PostgreSQL, Flutter |
-| **[PharmaRDC](https://pharmardc.online)** | Gestion de pharmacies : stock par lot, assurances, point de vente hors ligne | Laravel, Vue, Inertia, PWA |
-| **GUARDPRO** | Gestion de sociétés de gardiennage : plannings, rondes QR, incidents, facturation | Laravel, React, TypeScript, PWA |
-| **RentManager RDC** | Gestion locative : baux, loyers, charges, relevés des propriétaires | Laravel, Vue, TypeScript |
-| **ConvivApp** | Événements : invitations, plans de salle, contrôle des entrées | Laravel, React, Konva, Three.js |
-| **TikaNet** | Zones Wi-Fi : forfaits, tickets, caisse, supervision MikroTik | Laravel, React, Inertia |
+| **[Togital](https://togital.org)** | Gestion de cabinets d'avocats : dossiers, audiences, honoraires, portail client | PostgreSQL, Flutter |
+| **[PharmaRDC](https://pharmardc.online)** | Gestion de pharmacies : stock par lot, assurances, point de vente hors ligne | Vue, Inertia, PWA |
+| **GUARDPRO** | Gestion de sociétés de gardiennage : plannings, rondes QR, incidents, facturation | React, TypeScript, PWA |
+| **RentManager RDC** | Gestion locative : baux, loyers, charges, relevés des propriétaires | Vue, TypeScript |
+| **ConvivApp** | Événements : invitations, plans de salle, contrôle des entrées | React, Konva, Three.js |
+| **TikaNet** | Zones Wi-Fi : forfaits, tickets, caisse, supervision MikroTik | React, Inertia |
 
 J'ai aussi réalisé des ERP métier pour le **BTP**, la **logistique et la douane**, la **santé**, l'**enseignement** et la **restauration**.
 Le code de ces projets est privé. Je peux en faire une démonstration sur demande.
