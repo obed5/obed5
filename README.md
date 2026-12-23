@@ -1,6 +1,6 @@
 # Salut, moi c'est Obed Kolomoni 👋
 
-![Développeur full-stack Laravel, React et Vue](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF2D20&vCenter=true&width=620&height=40&lines=D%C3%A9veloppeur+full-stack+Laravel;ERP+et+SaaS+pour+la+RDC;Des+applis+qui+marchent+hors+ligne)
+![Développeur full-stack web et mobile](https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=FF2D20&vCenter=true&width=620&height=40&lines=D%C3%A9veloppeur+full-stack+web+et+mobile;ERP+et+SaaS+pour+la+RDC;Des+applis+qui+marchent+hors+ligne)
 
 Je conçois des **logiciels de gestion pour les entreprises de la République démocratique du Congo** : plusieurs agences, deux devises (USD et CDF) et une connexion Internet pas toujours stable.
 Je développe mes produits sous la marque **JAWEN SERVICES**.
@@ -25,8 +25,10 @@ Le code de ces projets est privé. Je peux en faire une démonstration sur deman
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![C# / .NET](https://img.shields.io/badge/C%23_%2F_.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge)
 
 **Frontend et mobile**
 
